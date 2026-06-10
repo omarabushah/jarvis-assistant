@@ -1,0 +1,39 @@
+# ── Secrets & credentials ────────────────────────────────────────────────────
+.env
+
+# ── Runtime data (never commit live memory or logs) ──────────────────────────
+jarvis_memory.db
+*.db
+*.log
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Build / packaging ─────────────────────────────────────────────────────────
+*.egg-info/
+dist/
+build/
+*.egg
+MANIFEST
+
+# ── IDE / editor ──────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.suo
+*.user
+.cursor/
+
+# ── OS artefacts ─────────────────────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+.DS_Store
